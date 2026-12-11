@@ -1,9 +1,8 @@
-name = name = "flat-base-161e"
+name = "flat-base-161e"
 main = "src/index.js"
 compatibility_date = "2026-12-11"
 
-# Replace DATABASE_ID with the ID of your Cloudflare D1 database.
 [[d1_databases]]
 binding = "DB"
 database_name = "shortlink_db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "a6cdac18-1833-4262-bbaa-bd57df69e7fb"
